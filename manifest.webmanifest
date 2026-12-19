@@ -1,8 +1,8 @@
 {
-  "name": "Teller",
-  "short_name": "Teller",
+  "name": "Counter",
+  "short_name": "Counter",
   "description": "Tap +1 to count things and see daily, weekly and monthly stats. Data stays on your device.",
-  "start_url": "./",
+  "start_url": "Counter_app.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
